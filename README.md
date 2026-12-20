@@ -29,6 +29,7 @@ learning/
 |---|---|
 | [001](Chinese/001.md) |名词|
 | [002](Chinese/002.md) |动词|
+| [002](Chinese/002.md) |形容词|
 | [007](Chinese/007.md) |Farewells & Basic Responses|
 | [008](Chinese/008.md) |Conversation Reactions|
 | [009](Chinese/009.md) |Feelings & Emotions|
