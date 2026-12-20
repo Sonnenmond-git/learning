@@ -6,7 +6,8 @@ learning/
 ├── English/
 │   ├── 001.md
 │   ├── 002.md
-│   └── 003.md
+│   ├── 003.md
+│   └── 006.md
 └── Chinese/
     ├── 001.md
     ├── 002.md
@@ -22,6 +23,7 @@ learning/
 | [001](English/001.md) |Nouns|
 | [002](English/002.md) |Verbs|
 | [003](English/003.md) |Adjectives|
+| [006](English/006.md) |Greetings|
 
 
 # Chinese
