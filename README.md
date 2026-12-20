@@ -31,4 +31,4 @@ learning/
 | [001](Chinese/001.md) |名词|
 | [002](Chinese/002.md) |动词|
 | [003](Chinese/003.md) |形容词|
-| [006](Chinese/003.md) |基础会话|
+| [006](Chinese/006.md) |基础会话|
