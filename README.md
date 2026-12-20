@@ -5,7 +5,8 @@ learning/
 ├── README.md
 ├── English/
 │   ├── 001.md
-│   └── 002.md
+│   ├── 002.md
+│   └── 003.md
 └── Chinese/
     ├── 001.md
     ├── 007.md
@@ -20,6 +21,7 @@ learning/
 |---|---|
 | [001](English/001.md) |Nouns|
 | [002](English/002.md) |Verbs|
+| [003](English/003.md) |Adjectives|
 
 
 # Chinese
