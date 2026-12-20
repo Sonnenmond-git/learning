@@ -19,7 +19,7 @@ learning/
 | File | Topic |
 |---|---|
 | [001](English/001.md) |Nouns|
-| [001](English/001.md) |Verbs|
+| [002](English/002.md) |Verbs|
 
 
 # Chinese
